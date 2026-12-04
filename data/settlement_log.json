@@ -13870,7 +13870,7 @@
       "sigma": 5826.06,
       "regime_at_prediction": "POS",
       "spot_at_record": 61508.01,
-      "actual_settlement": null,
+      "actual_settlement": 50944.68,
       "components": {
         "gbm": 17222.24,
         "gex": 12000.0,
@@ -13896,8 +13896,10 @@
         "gamma_flip": 60405.0,
         "contradiction": 0.0
       },
-      "error_sigma": null,
-      "error_usd": null
+      "error_sigma": 1.6838,
+      "error_usd": 9810.08,
+      "emh_error_usd": 10563.33,
+      "beats_emh": true
     },
     {
       "snapshot_num": 414,
@@ -13909,7 +13911,7 @@
       "sigma": 5870.31,
       "regime_at_prediction": "NEG",
       "spot_at_record": 59752.9,
-      "actual_settlement": null,
+      "actual_settlement": 50944.68,
       "components": {
         "gbm": 14938.23,
         "gex": 8700.0,
@@ -13935,8 +13937,10 @@
         "gamma_flip": 60610.0,
         "contradiction": 0.0
       },
-      "error_sigma": null,
-      "error_usd": null
+      "error_sigma": 1.3615,
+      "error_usd": 7992.3,
+      "emh_error_usd": 8808.22,
+      "beats_emh": true
     },
     {
       "snapshot_num": 415,
@@ -13948,7 +13952,7 @@
       "sigma": 4720.76,
       "regime_at_prediction": "NEG",
       "spot_at_record": 58351.14,
-      "actual_settlement": null,
+      "actual_settlement": 50944.68,
       "components": {
         "gbm": 14587.79,
         "gex": 8700.0,
@@ -13974,8 +13978,10 @@
         "gamma_flip": 60649.0,
         "contradiction": 0.0
       },
-      "error_sigma": null,
-      "error_usd": null
+      "error_sigma": 1.4294,
+      "error_usd": 6747.94,
+      "emh_error_usd": 7406.46,
+      "beats_emh": true
     },
     {
       "snapshot_num": 416,
@@ -13987,7 +13993,7 @@
       "sigma": 4901.52,
       "regime_at_prediction": "POS",
       "spot_at_record": 60576.5,
-      "actual_settlement": null,
+      "actual_settlement": 50944.68,
       "components": {
         "gbm": 16961.42,
         "gex": 11600.0,
@@ -14013,8 +14019,10 @@
         "gamma_flip": 60433.0,
         "contradiction": 0.0
       },
-      "error_sigma": null,
-      "error_usd": null
+      "error_sigma": 1.9513,
+      "error_usd": 9564.58,
+      "emh_error_usd": 9631.82,
+      "beats_emh": true
     },
     {
       "snapshot_num": 417,
@@ -14026,7 +14034,7 @@
       "sigma": 4307.81,
       "regime_at_prediction": "NEG",
       "spot_at_record": 59962.51,
-      "actual_settlement": null,
+      "actual_settlement": 50944.68,
       "components": {
         "gbm": 14990.63,
         "gex": 8700.0,
@@ -14052,8 +14060,10 @@
         "gamma_flip": 60642.0,
         "contradiction": 0.0
       },
-      "error_sigma": null,
-      "error_usd": null
+      "error_sigma": 2.0154,
+      "error_usd": 8681.76,
+      "emh_error_usd": 9017.83,
+      "beats_emh": true
     },
     {
       "snapshot_num": 418,
@@ -14065,7 +14075,7 @@
       "sigma": 4072.56,
       "regime_at_prediction": "NEG",
       "spot_at_record": 59597.06,
-      "actual_settlement": null,
+      "actual_settlement": 50944.68,
       "components": {
         "gbm": 14899.26,
         "gex": 8700.0,
@@ -14091,8 +14101,10 @@
         "gamma_flip": 60335.0,
         "contradiction": 0.0
       },
-      "error_sigma": null,
-      "error_usd": null
+      "error_sigma": 2.0607,
+      "error_usd": 8392.17,
+      "emh_error_usd": 8652.38,
+      "beats_emh": true
     },
     {
       "snapshot_num": 419,
@@ -14104,7 +14116,7 @@
       "sigma": 3559.11,
       "regime_at_prediction": "NEG",
       "spot_at_record": 59772.11,
-      "actual_settlement": null,
+      "actual_settlement": 50944.68,
       "components": {
         "gbm": 14943.03,
         "gex": 8700.0,
@@ -14130,8 +14142,10 @@
         "gamma_flip": 60399.0,
         "contradiction": 0.0
       },
-      "error_sigma": null,
-      "error_usd": null
+      "error_sigma": 2.3126,
+      "error_usd": 8230.87,
+      "emh_error_usd": 8827.43,
+      "beats_emh": true
     },
     {
       "snapshot_num": 420,
@@ -14143,7 +14157,7 @@
       "sigma": 2878.56,
       "regime_at_prediction": "NEG",
       "spot_at_record": 59845.12,
-      "actual_settlement": null,
+      "actual_settlement": 50944.68,
       "components": {
         "gbm": 14961.28,
         "gex": 9000.0,
@@ -14169,8 +14183,10 @@
         "gamma_flip": 60329.0,
         "contradiction": 0.0
       },
-      "error_sigma": null,
-      "error_usd": null
+      "error_sigma": 3.3166,
+      "error_usd": 9547.15,
+      "emh_error_usd": 8900.44,
+      "beats_emh": false
     },
     {
       "snapshot_num": 421,
@@ -14182,7 +14198,7 @@
       "sigma": 2087.79,
       "regime_at_prediction": "NEG",
       "spot_at_record": 51959.43,
-      "actual_settlement": null,
+      "actual_settlement": 50944.68,
       "components": {
         "gbm": 12989.86,
         "gex": 7800.0,
@@ -14206,6 +14222,47 @@
         "macd_4h": -1484.12,
         "regime_pos": 0.0,
         "gamma_flip": 60278.0,
+        "contradiction": 0.0
+      },
+      "error_sigma": 0.5466,
+      "error_usd": 1141.28,
+      "emh_error_usd": 1014.75,
+      "beats_emh": false
+    },
+    {
+      "snapshot_num": 422,
+      "expiry": "11DEC26",
+      "timestamp": "2026-12-04T09:56:16.130678+00:00",
+      "t_days_at_record": 6.92,
+      "predicted_median": 50264.65,
+      "predicted_mode": 50000,
+      "sigma": 5571.92,
+      "regime_at_prediction": "NEG",
+      "spot_at_record": 50537.58,
+      "actual_settlement": null,
+      "components": {
+        "gbm": 12634.4,
+        "gex": 7500.0,
+        "behavior": 16127.45,
+        "bayesian": 8002.81,
+        "timedecay": 6000.0
+      },
+      "weights_used": {
+        "gbm": 0.25,
+        "gex": 0.15,
+        "behavior": 0.32,
+        "bayesian": 0.16,
+        "timedecay": 0.12
+      },
+      "signals": {
+        "fr": 0.0001,
+        "skew": 24.5,
+        "skew_raw": 35.86,
+        "dvol": 79.61365,
+        "pcr_main": 4.211,
+        "macd_4h": -2338.37,
+        "regime_pos": 0.0,
+        "gamma_flip": 55488.0,
         "contradiction": 0.0
       },
       "error_sigma": null,
