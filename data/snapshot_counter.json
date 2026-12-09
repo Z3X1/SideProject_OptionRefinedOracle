@@ -1,21 +1,22 @@
 {
-  "last_snapshot": 432,
+  "last_snapshot": 433,
   "last_data": {
     "uft_median": 60288
   },
-  "count": 432,
-  "last_spot": 47429.815,
-  "last_fr": -0.0035116656365800003,
+  "count": 433,
+  "last_spot": 47524.415,
+  "last_fr": 0.0010590797312499999,
   "last_ls": 0,
-  "last_oi": 3.2613,
+  "last_oi": 3.0848,
   "hard_triggers": [
-    "OI\u8df3\u52d5+958\u5f35\uff083.36\u21923.26\u842c\uff09"
+    "FR\u7a7f\u8d8a+0.000%\uff08-0.00351\u2192+0.00106\uff09",
+    "OI\u8df3\u52d5+1,765\u5f35\uff083.26\u21923.08\u842c\uff09"
   ],
-  "last_trigger_ts": "2026-12-08T13:18:20.398815+00:00",
+  "last_trigger_ts": "2026-12-09T00:45:44.228737+00:00",
   "fr_armed": {
     "-0.01": true,
     "-0.005": true,
-    "0.0": true,
+    "0.0": false,
     "0.005": true,
     "0.01": true
   },
