@@ -1,18 +1,18 @@
 {
-  "last_snapshot": 434,
+  "last_snapshot": 435,
   "last_data": {
     "uft_median": 60288
   },
-  "count": 434,
-  "last_spot": 49545.255,
-  "last_fr": -0.0047762474665,
+  "count": 435,
+  "last_spot": 48804.315,
+  "last_fr": -0.00373944344238,
   "last_ls": 0,
-  "last_oi": 3.2209,
+  "last_oi": 3.1148,
   "hard_triggers": [
-    "Spot\u79fb\u52d5+2,021\uff08>1,670=0.5\u03c3\uff09",
-    "OI\u8df3\u52d5+1,361\u5f35\uff083.08\u21923.22\u842c\uff09"
+    "OI\u8df3\u52d5+1,061\u5f35\uff083.22\u21923.11\u842c\uff09",
+    "T=1d\u5f37\u5236\u89f8\u767c\uff08\u7d50\u7b97\u524d\u6700\u5f8c\u7a97\u53e3\uff09"
   ],
-  "last_trigger_ts": "2026-12-09T12:50:16.939427+00:00",
+  "last_trigger_ts": "2026-12-10T04:11:58.850060+00:00",
   "fr_armed": {
     "-0.01": true,
     "-0.005": true,
@@ -85,6 +85,9 @@
       1
     ],
     "4DEC26": [
+      1
+    ],
+    "11DEC26": [
       1
     ]
   }
