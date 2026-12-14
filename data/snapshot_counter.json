@@ -4,16 +4,16 @@
     "uft_median": 60288
   },
   "count": 439,
-  "last_spot": 48424.675,
-  "last_fr": -0.00177394004662,
+  "last_spot": 47685.205,
+  "last_fr": -0.00201315323414,
   "last_ls": 0,
-  "last_oi": 3.2722,
+  "last_oi": 3.2689,
   "hard_triggers": [],
-  "last_trigger_ts": "2026-12-13T08:38:06.382402+00:00",
+  "last_trigger_ts": "2026-12-14T00:59:30.366904+00:00",
   "fr_armed": {
     "-0.01": true,
     "-0.005": true,
-    "0.0": false,
+    "0.0": true,
     "0.005": true,
     "0.01": true
   },
