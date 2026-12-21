@@ -4,14 +4,12 @@
     "uft_median": 60288
   },
   "count": 455,
-  "last_spot": 46364.23,
-  "last_fr": 0.00652578450235,
+  "last_spot": 46114.82,
+  "last_fr": 0.0034336970851700003,
   "last_ls": 0,
-  "last_oi": 3.0494,
-  "hard_triggers": [
-    "OI\u8df3\u52d5+362\u5f35\uff083.09\u21923.05\u842c\uff09"
-  ],
-  "last_trigger_ts": "2026-12-20T22:27:38.804131+00:00",
+  "last_oi": 3.0497,
+  "hard_triggers": [],
+  "last_trigger_ts": "2026-12-21T02:11:52.124522+00:00",
   "fr_armed": {
     "-0.01": true,
     "-0.005": true,
