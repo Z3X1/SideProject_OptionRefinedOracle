@@ -16125,7 +16125,7 @@
       "sigma": 4251.93,
       "regime_at_prediction": "POS",
       "spot_at_record": 49746.38,
-      "actual_settlement": null,
+      "actual_settlement": 49315.65,
       "components": {
         "gbm": 13928.99,
         "gex": 10000.0,
@@ -16151,8 +16151,10 @@
         "gamma_flip": 46000.0,
         "contradiction": 0.0
       },
-      "error_sigma": null,
-      "error_usd": null
+      "error_sigma": 0.1766,
+      "error_usd": 750.83,
+      "emh_error_usd": 430.73,
+      "beats_emh": false
     },
     {
       "snapshot_num": 472,
@@ -16164,7 +16166,7 @@
       "sigma": 3928.09,
       "regime_at_prediction": "POS",
       "spot_at_record": 49849.35,
-      "actual_settlement": null,
+      "actual_settlement": 49315.65,
       "components": {
         "gbm": 13957.82,
         "gex": 10000.0,
@@ -16190,8 +16192,10 @@
         "gamma_flip": 46000.0,
         "contradiction": 0.0
       },
-      "error_sigma": null,
-      "error_usd": null
+      "error_sigma": 0.3166,
+      "error_usd": 1243.74,
+      "emh_error_usd": 533.7,
+      "beats_emh": false
     },
     {
       "snapshot_num": 473,
@@ -16203,7 +16207,7 @@
       "sigma": 3883.32,
       "regime_at_prediction": "POS",
       "spot_at_record": 49387.43,
-      "actual_settlement": null,
+      "actual_settlement": 49315.65,
       "components": {
         "gbm": 13828.48,
         "gex": 10000.0,
@@ -16229,8 +16233,10 @@
         "gamma_flip": 46000.0,
         "contradiction": 0.0
       },
-      "error_sigma": null,
-      "error_usd": null
+      "error_sigma": 0.1871,
+      "error_usd": 726.74,
+      "emh_error_usd": 71.78,
+      "beats_emh": false
     },
     {
       "snapshot_num": 474,
@@ -16242,7 +16248,7 @@
       "sigma": 3758.51,
       "regime_at_prediction": "POS",
       "spot_at_record": 49196.04,
-      "actual_settlement": null,
+      "actual_settlement": 49315.65,
       "components": {
         "gbm": 13774.89,
         "gex": 10000.0,
@@ -16268,8 +16274,10 @@
         "gamma_flip": 46000.0,
         "contradiction": 0.0
       },
-      "error_sigma": null,
-      "error_usd": null
+      "error_sigma": 0.0656,
+      "error_usd": 246.47,
+      "emh_error_usd": 119.61,
+      "beats_emh": false
     },
     {
       "snapshot_num": 475,
@@ -16281,7 +16289,7 @@
       "sigma": 3464.27,
       "regime_at_prediction": "POS",
       "spot_at_record": 49748.63,
-      "actual_settlement": null,
+      "actual_settlement": 49315.65,
       "components": {
         "gbm": 13929.62,
         "gex": 10000.0,
@@ -16307,8 +16315,10 @@
         "gamma_flip": 46000.0,
         "contradiction": 0.0
       },
-      "error_sigma": null,
-      "error_usd": null
+      "error_sigma": 0.2393,
+      "error_usd": 828.91,
+      "emh_error_usd": 432.98,
+      "beats_emh": false
     },
     {
       "snapshot_num": 476,
@@ -16320,7 +16330,7 @@
       "sigma": 3489.15,
       "regime_at_prediction": "POS",
       "spot_at_record": 49986.86,
-      "actual_settlement": null,
+      "actual_settlement": 49315.65,
       "components": {
         "gbm": 13996.32,
         "gex": 10000.0,
@@ -16346,8 +16356,10 @@
         "gamma_flip": 46000.0,
         "contradiction": 0.0
       },
-      "error_sigma": null,
-      "error_usd": null
+      "error_sigma": 0.1835,
+      "error_usd": 640.11,
+      "emh_error_usd": 671.21,
+      "beats_emh": true
     },
     {
       "snapshot_num": 477,
@@ -16359,7 +16371,7 @@
       "sigma": 3467.02,
       "regime_at_prediction": "POS",
       "spot_at_record": 49562.97,
-      "actual_settlement": null,
+      "actual_settlement": 49315.65,
       "components": {
         "gbm": 13877.63,
         "gex": 10000.0,
@@ -16385,8 +16397,10 @@
         "gamma_flip": 46000.0,
         "contradiction": 0.0
       },
-      "error_sigma": null,
-      "error_usd": null
+      "error_sigma": 0.2093,
+      "error_usd": 725.73,
+      "emh_error_usd": 247.32,
+      "beats_emh": false
     },
     {
       "snapshot_num": 478,
@@ -16398,7 +16412,7 @@
       "sigma": 3047.07,
       "regime_at_prediction": "POS",
       "spot_at_record": 48678.16,
-      "actual_settlement": null,
+      "actual_settlement": 49315.65,
       "components": {
         "gbm": 13629.88,
         "gex": 9800.0,
@@ -16424,8 +16438,10 @@
         "gamma_flip": 46000.0,
         "contradiction": 0.0
       },
-      "error_sigma": null,
-      "error_usd": null
+      "error_sigma": 0.1451,
+      "error_usd": 442.22,
+      "emh_error_usd": 637.49,
+      "beats_emh": true
     },
     {
       "snapshot_num": 479,
@@ -16437,7 +16453,7 @@
       "sigma": 3028.84,
       "regime_at_prediction": "POS",
       "spot_at_record": 48318.27,
-      "actual_settlement": null,
+      "actual_settlement": 49315.65,
       "components": {
         "gbm": 13529.12,
         "gex": 9200.0,
@@ -16463,8 +16479,10 @@
         "gamma_flip": 46000.0,
         "contradiction": 0.0
       },
-      "error_sigma": null,
-      "error_usd": null
+      "error_sigma": 0.5918,
+      "error_usd": 1792.38,
+      "emh_error_usd": 997.38,
+      "beats_emh": false
     },
     {
       "snapshot_num": 480,
@@ -16476,7 +16494,7 @@
       "sigma": 3025.28,
       "regime_at_prediction": "POS",
       "spot_at_record": 48571.77,
-      "actual_settlement": null,
+      "actual_settlement": 49315.65,
       "components": {
         "gbm": 13600.1,
         "gex": 9800.0,
@@ -16502,8 +16520,10 @@
         "gamma_flip": 46000.0,
         "contradiction": 0.0
       },
-      "error_sigma": null,
-      "error_usd": null
+      "error_sigma": 0.1705,
+      "error_usd": 515.74,
+      "emh_error_usd": 743.88,
+      "beats_emh": true
     },
     {
       "snapshot_num": 481,
@@ -16515,7 +16535,7 @@
       "sigma": 2638.67,
       "regime_at_prediction": "POS",
       "spot_at_record": 49124.63,
-      "actual_settlement": null,
+      "actual_settlement": 49315.65,
       "components": {
         "gbm": 13754.9,
         "gex": 9800.0,
@@ -16541,8 +16561,10 @@
         "gamma_flip": 46000.0,
         "contradiction": 0.0
       },
-      "error_sigma": null,
-      "error_usd": null
+      "error_sigma": 0.0385,
+      "error_usd": 101.61,
+      "emh_error_usd": 191.02,
+      "beats_emh": true
     },
     {
       "snapshot_num": 483,
@@ -16554,7 +16576,7 @@
       "sigma": 2047.29,
       "regime_at_prediction": "POS",
       "spot_at_record": 48577.72,
-      "actual_settlement": null,
+      "actual_settlement": 49315.65,
       "components": {
         "gbm": 13601.76,
         "gex": 9800.0,
@@ -16580,8 +16602,10 @@
         "gamma_flip": 46000.0,
         "contradiction": 0.0
       },
-      "error_sigma": null,
-      "error_usd": null
+      "error_sigma": 0.2509,
+      "error_usd": 513.68,
+      "emh_error_usd": 737.93,
+      "beats_emh": true
     },
     {
       "snapshot_num": 484,
@@ -16593,7 +16617,7 @@
       "sigma": 2088.62,
       "regime_at_prediction": "POS",
       "spot_at_record": 49891.45,
-      "actual_settlement": null,
+      "actual_settlement": 49315.65,
       "components": {
         "gbm": 13969.61,
         "gex": 10000.0,
@@ -16619,8 +16643,10 @@
         "gamma_flip": 46000.0,
         "contradiction": 0.0
       },
-      "error_sigma": null,
-      "error_usd": null
+      "error_sigma": 0.3109,
+      "error_usd": 649.29,
+      "emh_error_usd": 575.8,
+      "beats_emh": false
     },
     {
       "snapshot_num": 485,
@@ -16632,7 +16658,7 @@
       "sigma": 1521.11,
       "regime_at_prediction": "POS",
       "spot_at_record": 51146.02,
-      "actual_settlement": null,
+      "actual_settlement": 49315.65,
       "components": {
         "gbm": 14320.89,
         "gex": 10200.0,
@@ -16658,8 +16684,10 @@
         "gamma_flip": 46000.0,
         "contradiction": 0.0
       },
-      "error_sigma": null,
-      "error_usd": null
+      "error_sigma": 1.2999,
+      "error_usd": 1977.33,
+      "emh_error_usd": 1830.37,
+      "beats_emh": false
     },
     {
       "snapshot_num": 486,
@@ -16671,7 +16699,7 @@
       "sigma": 1484.46,
       "regime_at_prediction": "POS",
       "spot_at_record": 50290.42,
-      "actual_settlement": null,
+      "actual_settlement": 49315.65,
       "components": {
         "gbm": 14081.32,
         "gex": 10000.0,
@@ -16697,8 +16725,10 @@
         "gamma_flip": 46000.0,
         "contradiction": 0.0
       },
-      "error_sigma": null,
-      "error_usd": null
+      "error_sigma": 0.6586,
+      "error_usd": 977.73,
+      "emh_error_usd": 974.77,
+      "beats_emh": false
     },
     {
       "snapshot_num": 487,
@@ -16710,7 +16740,7 @@
       "sigma": 1455.12,
       "regime_at_prediction": "POS",
       "spot_at_record": 49361.33,
-      "actual_settlement": null,
+      "actual_settlement": 49315.65,
       "components": {
         "gbm": 13821.17,
         "gex": 10000.0,
@@ -16736,8 +16766,10 @@
         "gamma_flip": 46000.0,
         "contradiction": 0.0
       },
-      "error_sigma": null,
-      "error_usd": null
+      "error_sigma": 0.3122,
+      "error_usd": 454.33,
+      "emh_error_usd": 45.68,
+      "beats_emh": false
     },
     {
       "snapshot_num": 488,
@@ -16749,7 +16781,7 @@
       "sigma": 1449.75,
       "regime_at_prediction": "POS",
       "spot_at_record": 49235.02,
-      "actual_settlement": null,
+      "actual_settlement": 49315.65,
       "components": {
         "gbm": 13785.81,
         "gex": 10000.0,
@@ -16771,6 +16803,47 @@
         "dvol": 56.25566,
         "pcr_main": 0.835,
         "macd_4h": 293.1,
+        "regime_pos": 1.0,
+        "gamma_flip": 46000.0,
+        "contradiction": 0.0
+      },
+      "error_sigma": 0.0518,
+      "error_usd": 75.15,
+      "emh_error_usd": 80.63,
+      "beats_emh": true
+    },
+    {
+      "snapshot_num": 489,
+      "expiry": "8JAN27",
+      "timestamp": "2027-01-01T11:12:06.823077+00:00",
+      "t_days_at_record": 6.87,
+      "predicted_median": 49517.53,
+      "predicted_mode": 50000,
+      "sigma": 3811.99,
+      "regime_at_prediction": "POS",
+      "spot_at_record": 49576.28,
+      "actual_settlement": null,
+      "components": {
+        "gbm": 13881.36,
+        "gex": 10000.0,
+        "behavior": 13660.42,
+        "bayesian": 5975.75,
+        "timedecay": 6000.0
+      },
+      "weights_used": {
+        "gbm": 0.28,
+        "gex": 0.2,
+        "behavior": 0.28,
+        "bayesian": 0.12,
+        "timedecay": 0.12
+      },
+      "signals": {
+        "fr": -3e-05,
+        "skew": -0.21,
+        "skew_raw": 6.23,
+        "dvol": 55.52323,
+        "pcr_main": 0.835,
+        "macd_4h": 242.39,
         "regime_pos": 1.0,
         "gamma_flip": 46000.0,
         "contradiction": 0.0
